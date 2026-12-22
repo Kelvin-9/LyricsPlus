@@ -239,7 +239,7 @@ namespace LyricsPlus
 
                     if (trigger.Duration == 0f)
                     {
-                        EmbeddedDataManager.ModifyOffset(mapFrom, from);
+                        EmbeddedDataManager.ModifyOffset(mapFrom, to);
                         return;
                     }
 
@@ -263,7 +263,7 @@ namespace LyricsPlus
 
                     if (trigger.Duration == 0f)
                     {
-                        EmbeddedDataManager.ModifyScale(mapFrom, from);
+                        EmbeddedDataManager.ModifyScale(mapFrom, to);
                         return;
                     }
 
@@ -287,7 +287,7 @@ namespace LyricsPlus
 
                     if (trigger.Duration == 0f)
                     {
-                        EmbeddedDataManager.ModifyRotation(mapFrom, new Vector5(from, pivotCharIndex));
+                        EmbeddedDataManager.ModifyRotation(mapFrom, new Vector5(to, pivotCharIndex));
                         return;
                     }
 

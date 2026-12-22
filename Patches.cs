@@ -365,7 +365,7 @@ namespace LyricsPlus
             }
 
             hasPreloadedLyricGlyphs = false;
-        }
+        } 
 
         [HarmonyPatch(typeof(TMP_InputField), "OnEnable")]
         [HarmonyPostfix]

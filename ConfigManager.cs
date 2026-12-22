@@ -12,7 +12,7 @@ namespace LyricsPlus
 {
     internal class ConfigManager
     {
-        private static ConfigFile _config = new ConfigFile(Path.Combine(Paths.ConfigPath, "LyricsPlus.cfg"), true);
+        private static readonly ConfigFile _config = new(Path.Combine(Paths.ConfigPath, "LyricsPlus.cfg"), true);
 
         private static ConfigEntry<bool> _enableLyricsPlus;
         private static ConfigEntry<bool> _embeddedOnly;
@@ -28,8 +28,6 @@ namespace LyricsPlus
         private static ConfigEntry<float> _defaultFadeInRatio;
         private static ConfigEntry<float> _defaultFadeOutRatio;
 
-
-        Dictionary<string, object> defaultShaderParams = [];
 
         public static CustomGroup? quickModGroup;
         public static CustomButton? openLyricFileButton;
